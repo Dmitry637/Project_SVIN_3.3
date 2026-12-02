@@ -1,0 +1,9 @@
+[tool.ruff]
+line-length = 79
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "E501", "F", "I", "C90"]
+
+[tool.ruff.lint.mccabe]
+max-complexity = 10
